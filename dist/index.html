@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#f8f8f6" />
+  <meta name="description" content="WARD PHOTO — a personal photography journal by Ward Wang. Places, people and passing moments." />
+  <title>WARD PHOTO — Photography by Ward Wang</title>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./scroll.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="WARD PHOTO home">WARD<span class="thin">PHOTO</span><span class="wordmark-period">.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><button id="menuContact">Contact</button></nav>
+  </header>
+  <main id="home">
+    <section class="intro wrap">
+      <div class="eyebrow"><span class="line"></span> INDEPENDENT PHOTOGRAPHY JOURNAL <span class="year">EST. 2026</span></div>
+      <h1>Collected<br /><em>moments.</em></h1>
+      <div class="intro-bottom"><p>Places I've been. People I've met.<br />The fleeting beauty in between.</p><span>PHOTOGRAPHY BY<br /><strong>WARD WANG</strong></span></div>
+    </section>
+    <section id="work" class="work wrap" aria-label="Photography collections">
+      <div class="sectionline"><span>SELECTED STORIES</span><span>01 — 04</span></div>
+      <div id="collectionGrid" class="collection-grid"></div>
+    </section>
+    <section id="about" class="about wrap"><div class="about-title">Behind<br /><em>the lens.</em></div><div class="about-copy"><span class="micro">A NOTE FROM WARD</span><p>I'm drawn to the quiet details of unfamiliar places — the everyday gestures, changing light, and ordinary scenes that become memories.</p><p>This is a growing archive of the moments I choose to keep.</p><span class="signature">Ward Wang</span></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> WARD PHOTO</span><span>MADE TO REMEMBER</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <dialog id="galleryDialog" class="gallery-dialog" aria-label="Photography collection"><div class="gallery-shell"><div class="gallery-top"><button class="gallery-back" id="closeGallery">BACK TO ALL STORIES</button><span id="galleryCounter">10 PHOTOGRAPHS</span><button id="closeGalleryX" aria-label="Close gallery">✕</button></div><div class="gallery-heading"><span id="galleryKicker"></span><h2 id="galleryTitle"></h2><p id="galleryDesc"></p><span class="scroll-note">SCROLL TO EXPLORE ↓</span></div><div id="verticalGallery" class="vertical-gallery"></div><p class="gallery-disclaimer" id="galleryDisclaimer">DEMONSTRATION IMAGERY — NOT PHOTOGRAPHS BY WARD WANG</p><button class="back-bottom" id="closeGalleryBottom">BACK TO ALL STORIES</button></div></dialog>
+  <script src="./photos.js"></script><script src="./script.js"></script>
+</body>
+</html>
